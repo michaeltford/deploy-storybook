@@ -1,0 +1,11 @@
+{
+  "reason.noChangesToSave": "No changes to save",
+  "reason.scriptsReadOnly": "Scripts can't be changed while the workbook structure is protected.",
+  "scriptEditor.glyph.autoRun": "Auto Run",
+  "scriptEditor.glyph.formula": "Formula",
+  "scriptEditor.glyph.macro": "Macro",
+  "scriptEditor.loading": "Loading...",
+  "scriptEditor.notSavedErrors": "Not saved: fix the errors first. The last saved version is still in use.",
+  "scriptEditor.retry": "Retry",
+  "scriptEditor.saving": "Saving Scripts..."
+}

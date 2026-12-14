@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DkW27tQK.js";function t(e){r=e}function n(e){return r?r(e):Promise.reject(Error(`The script compiler's files were not provided ('${e}').`))}var r;function i(){return(i=e((()=>{r=null})))()}export{t as n,n as r,i as t};

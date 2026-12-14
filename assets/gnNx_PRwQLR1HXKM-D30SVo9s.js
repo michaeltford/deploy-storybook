@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DkW27tQK.js";var t,n,r;function i(){return(i=e((()=>{t=`studioAbout`,n=`showAbout`,r=e=>{let t=[];for(let n of e.resolveMembers(`studioAbout`)??[]){if(!n||n===`-`)continue;let r=typeof n==`string`?e.get(n):n;r?.key&&r.render&&t.push(r)}return t}})))()}export{n as i,i as n,r,t};
