@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DkW27tQK.js";import{D as t,E as n,O as r,k as i}from"./Box-CNpK8xSA.js";function a(e){return r(`MuiListItemIcon`,e)}var o;function s(){return(s=e((()=>{t(),i(),o=n(`MuiListItemIcon`,[`root`,`alignItemsFlexStart`])})))()}export{s as n,o as r,a as t};

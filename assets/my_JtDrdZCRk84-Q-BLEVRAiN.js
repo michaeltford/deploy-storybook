@@ -1,0 +1,3 @@
+import{n as e}from"./rolldown-runtime-DkW27tQK.js";import{n as t,t as n}from"./DzW8f-fNgyfdlwFC-BjaAR614.js";import{r,t as i}from"./DRDx8bnqbQ2SpzbU-CXp8m93-.js";function a(){if(s)return s;let e=(async()=>{try{let e=new TextDecoder().decode(await r(`typescript`));return(await t(`${e}
+export default ts;
+`)).default}catch(e){throw Error(`TypeScript could not be loaded.`,{cause:e})}})();return s=e,e.catch(()=>{s===e&&(s=null)}),e}function o(e,t){}var s;function c(){return(c=e((()=>{n(),i(),s=null})))()}c();export{a as initialize,o as readLibFile};

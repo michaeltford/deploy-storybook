@@ -1,0 +1,9 @@
+import{a as e,n as t}from"./rolldown-runtime-DkW27tQK.js";import{t as n}from"./react-DCluhXK3.js";import{t as r}from"./jsx-runtime-DeHZSEgm.js";import{bt as i,ht as a}from"./esm-DVA5qPU1.js";import{a as o,t as s,u as c,v as l}from"./esm-BR2NKrfd.js";import{A as u,K as d,b as f}from"./Cg7iBTG-Lz98jV5w-CcFd-Ysh.js";import{n as p,t as m}from"./components-BVYloyr-.js";var h,g,_,v,y,b,x,S;function C(){return(C=t((()=>{h=e(n(),1),i(),c(),m(),g=r(),_={subscribe:e=>()=>{},notify:()=>{}},v=()=>{let e=a,t={[f.logo]:{[d]:{order:0}},[f.undo]:{[d]:{order:1}},[l.agent]:{[u]:{order:100}},[f.fileMenu]:{},[f.open]:{},[f.save]:{},[f.title]:{}};for(let[n,r]of Object.entries(t))e.setContributions(n,r);return()=>{for(let n of Object.keys(t))e.setContributions(n,null)}},y=()=>{let[e,t]=(0,h.useState)(!1);return(0,h.useEffect)(()=>{let e=v(),n=o(_);return t(!0),()=>{n.dispose(),e()}},[]),e?(0,g.jsx)(s,{}):null},b=p(y),b.args={},b.storyName=`Ribbon Only`,x={title:`Studio/Ribbon Only`,component:s},S=[`RibbonOnly`],b.parameters={...b.parameters,docs:{...b.parameters?.docs,source:{originalSource:`asStory(Template)`,...b.parameters?.docs?.source},description:{story:`**A ribbon only, as the VS Code extension draws Studio.** No title bar: the editor's tab already
+names the file, and VS Code owns opening and saving it. The SheetXL logo and Undo sit before the
+ribbon's tabs (\`workbookToolbarsStart\`); the agent indicator is moved after them
+(\`workbookToolbarsEnd\`), after Share when the host plugin is on (Share is there by default). The file menu,
+Open, Save and the title are shown nowhere.
+
+All of it is one call per entry, \`DefaultCommandButtonRegistry.setContributions(key, where)\`, made
+before or after Studio loads. Narrow the canvas below 530 px to see the tabs become a select with
+both ends kept.`,...b.parameters?.docs?.description}}}})))()}C();export{b as RibbonOnly,S as __namedExportsOrder,x as default};

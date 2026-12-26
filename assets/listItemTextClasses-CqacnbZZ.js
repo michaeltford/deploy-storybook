@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DkW27tQK.js";import{D as t,E as n,O as r,k as i}from"./Box-CNpK8xSA.js";function a(e){return r(`MuiListItemText`,e)}var o;function s(){return(s=e((()=>{t(),i(),o=n(`MuiListItemText`,[`root`,`multiline`,`dense`,`inset`,`primary`,`secondary`])})))()}export{s as n,o as r,a as t};

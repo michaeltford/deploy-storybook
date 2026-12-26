@@ -1,0 +1,21 @@
+{
+  "booleans": { "true": "WAHR", "false": "FALSCH" },
+  "errors": {
+    "Value": "#WERT!",
+    "Ref": "#BEZUG!",
+    "Num": "#ZAHL!",
+    "NA": "#NV",
+    "Spill": "#ÜBERLAUF!",
+    "Connect": "#VERBINDEN!",
+    "Blocked": "#BLOCKIERT!",
+    "Field": "#FELD!",
+    "Busy": "#BELEGT!"
+  },
+  "specifiers": {
+    "all": "Alle",
+    "data": "Daten",
+    "headers": "Kopfzeilen",
+    "totals": "Ergebnisse",
+    "thisRow": "Diese Zeile"
+  }
+}
