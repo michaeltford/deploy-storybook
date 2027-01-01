@@ -1,0 +1,16 @@
+{
+  "kind": "locales",
+  "package": "@sheetxl/pdf-react",
+  "entries": [
+    {
+      "path": "de/pdfViewer.msg.json",
+      "locale": "de",
+      "role": "messages"
+    },
+    {
+      "path": "en/pdfViewer.msg.json",
+      "locale": "en",
+      "role": "messages"
+    }
+  ]
+}

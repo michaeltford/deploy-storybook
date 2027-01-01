@@ -1,0 +1,12 @@
+{
+  "error.pdf.fontsUnavailable": "Die Schriftarten für die PDF-Datei konnten nicht geladen werden. Überprüfen Sie Ihre Verbindung, und versuchen Sie es erneut.",
+  "error.pdf.nothingToPrint": "Es gibt nichts zu drucken.",
+  "error.pdf.pageRange.order": "Der Seitenbereich endet bei {to}, bevor er bei {from} beginnt.",
+  "error.pdf.pageRange.whole": "Der Seitenbereich muss aus ganzen Zahlen ab 1 bestehen.",
+  "error.pdf.password": "Eine PDF-Datei kann nicht mit einem Kennwort geschrieben werden. Setzen Sie das Kennwort auf null, um sie ohne Kennwort zu schreiben.",
+  "issue.pdf.drawing.partial": "Einige Objekte {kind, select, chart{vom Typ Diagramm} shape{vom Typ Form} other{eines anderen Typs}} sind nicht vollständig in der PDF-Datei.",
+  "issue.pdf.drawing.text": "Text, der vertikal, in Spalten, verformt oder zum Einpassen verkleinert ist, fehlt in der PDF-Datei in Objekten {kind, select, shape{vom Typ Form} other{eines anderen Typs}}.",
+  "issue.pdf.drawing.unsupported": "Objekte {kind, select, button{vom Typ Schaltfläche} chart{vom Typ Diagramm} checkBox{vom Typ Kontrollkästchen} dialog{vom Typ Dialogfeld} dropDown{vom Typ Kombinationsfeld} editBox{vom Typ Eingabefeld} groupBox{vom Typ Gruppenfeld} label{vom Typ Bezeichnung} listBox{vom Typ Listenfeld} optionButton{vom Typ Optionsfeld} scrollBar{vom Typ Bildlaufleiste} shape{vom Typ Form} slicer{vom Typ Datenschnitt} spinner{vom Typ Drehfeld} other{eines anderen Typs}} sind nicht in der PDF-Datei.",
+  "issue.pdf.picture.unreadable": "Bilder, die nicht gelesen werden können, sind nicht in der PDF-Datei.",
+  "issue.pdf.picture.unsupported": "Bilder vom Typ {type} sind nicht in der PDF-Datei."
+}

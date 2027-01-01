@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DkW27tQK.js";import{t}from"./react-DCluhXK3.js";var n,r;function i(){return(i=e((()=>{n=t(),r=e=>{let t=e?.getFetcher()??null,r=(0,n.useCallback)(e=>t?t.addListeners({onChange:e}):()=>{},[t]),i=(0,n.useCallback)(()=>!t||t.getStatus()===`allowed`,[t]);return(0,n.useSyncExternalStore)(r,i,i)}})))()}export{r as n,i as t};

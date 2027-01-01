@@ -1,0 +1,12 @@
+{
+  "error.pdf.fontsUnavailable": "The fonts for the PDF could not be loaded. Check your connection and try again.",
+  "error.pdf.nothingToPrint": "There is nothing to print.",
+  "error.pdf.pageRange.order": "The page range ends at {to}, before it starts at {from}.",
+  "error.pdf.pageRange.whole": "The page range must be in whole numbers from 1.",
+  "error.pdf.password": "A PDF cannot be written with a password. Set the password to null to write it without one.",
+  "issue.pdf.drawing.partial": "Some objects of the type {type} are not in the PDF in full.",
+  "issue.pdf.drawing.text": "Text that is vertical, in columns, warped or shrunk to fit is not in the PDF in objects of the type {type}.",
+  "issue.pdf.drawing.unsupported": "Objects of the type {type} are not in the PDF.",
+  "issue.pdf.picture.unreadable": "Pictures that cannot be read are not in the PDF.",
+  "issue.pdf.picture.unsupported": "Pictures of the type {type} are not in the PDF."
+}

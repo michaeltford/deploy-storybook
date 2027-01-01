@@ -1,0 +1,4 @@
+{
+  "issue.csv.sheet.leftOut": "Alle Blätter außer „{sheet}“ werden weggelassen. Eine CSV-Datei enthält nur ein Blatt.",
+  "issue.sxl.drawing.lost": "Zeichnungen, die in keinem Format gespeichert werden können, werden weggelassen."
+}

@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DkW27tQK.js";import{i as t,o as n,r}from"./o2O_GTCZwniwXAyo-BtrzDoUs.js";function i(){return(i=e((()=>{r()})))()}i();export{n as CompoundDocumentCompression,t as VBAProject};

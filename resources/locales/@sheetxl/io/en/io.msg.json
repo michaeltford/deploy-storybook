@@ -1,0 +1,4 @@
+{
+  "issue.csv.sheet.leftOut": "Sheets other than “{sheet}” are left out. A CSV file holds only one sheet.",
+  "issue.sxl.drawing.lost": "Drawings that can't be saved in any format are left out."
+}

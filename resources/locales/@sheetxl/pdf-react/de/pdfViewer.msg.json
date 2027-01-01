@@ -1,0 +1,5 @@
+{
+  "pdfViewer.page": "Seite {number}",
+  "pdfViewer.pageFailed": "Diese Seite konnte nicht angezeigt werden.",
+  "pdfViewer.workerFailed": "Der PDF-Worker konnte nicht gestartet werden."
+}
